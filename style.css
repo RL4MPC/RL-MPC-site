@@ -1,0 +1,28 @@
+:root{color-scheme:light;--ink:#18364a;--teal:#00756e;--line:#d8e3e8}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;background:#f3f7f9;color:var(--ink);font-variant-numeric:tabular-nums}
+.wrap{width:min(1560px,94%);margin:auto}header{background:white;border-bottom:1px solid var(--line)}
+.top,.row,#choices,#crowds,.links,.bar,.caption,figcaption,.key,.key span{display:flex;align-items:center;gap:10px}
+.top{height:78px}h1{font-size:27px;letter-spacing:-.8px}h1 span{font-size:18px;letter-spacing:0;font-weight:550;margin-left:12px;padding-left:16px;border-left:1px solid var(--line)}
+a,.links button{color:var(--teal);text-decoration:none;font-size:14px}.top a,#seedbox,.links{margin-left:auto}
+.controls,figure,.bar{background:#fff;border:1px solid var(--line);border-radius:14px}
+.controls{margin-top:22px;padding:4px 20px}.row{padding:14px 0;flex-wrap:wrap}.row b{width:84px}.methods{border-top:1px solid #edf1f4}
+#crowds,#choices{flex-wrap:wrap;gap:8px}button,select{cursor:pointer;font:inherit;border:1px solid var(--line);background:white;color:inherit;padding:8px 14px;border-radius:8px;white-space:nowrap}
+button:hover,select:hover{border-color:#459e99;background:#f3fbfa}button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #45aaa4;outline-offset:3px}
+#seedbox{font-size:14px;color:#526b7b}select{padding:7px 10px;color:var(--ink)}#seed{margin-left:6px}
+#crowds button{min-width:92px;font-weight:600}#crowds [aria-pressed=true]{background:#18394e;color:white;border-color:#18394e}
+#choices button{font-size:14px;padding:8px 10px;display:flex;align-items:center;gap:7px}
+#choices button:before{content:'';display:inline-grid;place-items:center;box-sizing:border-box;width:15px;height:15px;border:1px solid #acc0cb;border-radius:4px;font:bold 12px/1 Arial}
+#choices [aria-pressed=true]{background:#e8f7f4;border-color:#52a99f;color:#006760;font-weight:600}
+#choices [aria-pressed=true]:before{content:'✓';background:var(--teal);border-color:var(--teal);color:white}
+.links button{padding:4px;border:0}.caption,figcaption{justify-content:space-between;flex-wrap:wrap}
+h2{font-size:19px;margin:0}.caption{margin:22px 2px 12px}#status{color:#526b7b;font-size:14px}
+#grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#grid.single{grid-template-columns:minmax(0,1050px);justify-content:center}figure{margin:0;overflow:hidden}video{display:block;width:100%;aspect-ratio:16/9;background:white;cursor:pointer}
+figcaption{padding:10px 16px;border-top:1px solid #edf1f4}figcaption span{margin-right:auto;color:#526b7b;font-size:14px}
+.bar{position:sticky;bottom:10px;box-shadow:0 5px 18px #13354510;padding:12px 16px;margin:16px 0;gap:14px;z-index:1}
+#play{background:var(--teal);color:white;border:none;min-width:110px}#again{display:grid;place-items:center;border:0;padding:6px}
+input{min-width:0;flex:1;accent-color:var(--teal);cursor:pointer}.bar span{font-size:14px;white-space:nowrap}
+#guide{padding:21px 0 36px;color:#526b7b;font-size:14px}#guide h2{color:var(--ink);font-size:16px}p{margin:6px 0}
+.key{flex-wrap:wrap;margin:12px 0;gap:12px 24px}.key i{display:block;width:15px;height:15px}.key .line{background:#007b8b;height:3px;width:23px}.risk{background:radial-gradient(#fa4223,#ffdf62,transparent);border-radius:50%}.box{background:#34373a}.goal{border-radius:50%;border:3px solid #5ecedf}
+@media(min-width:1250px){#grid.many{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:780px){#grid{grid-template-columns:1fr}.controls{padding:0 12px}.top{height:60px;gap:5px}h1{font-size:21px}h1 span{font-size:14px;padding-left:8px;margin-left:5px}.top svg{width:30px}.top a{font-size:12px}.row b{width:100%}#seedbox{margin-left:0}#crowds{flex:1}#crowds button{min-width:0;flex:1;padding:7px 10px}.links{order:1;margin:0}.bar{gap:6px;padding:10px;flex-wrap:wrap;bottom:4px}#seek{order:5;flex-basis:100%;margin-top:6px}#speed{margin-left:auto}#play{min-width:78px;padding:7px 8px}#end:before{content:'/ '}#choices button{font-size:13px;padding:7px}#choices{gap:6px}figcaption{font-size:14px}.caption{gap:4px;align-items:start;flex-direction:column}}
