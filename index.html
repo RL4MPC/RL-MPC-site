@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="在同一行人场景、同一种子下同步对比 RL-MPC、固定权重 MPC 和 TMPC 的真实仿真轨迹。">
 <title>RL-MPC · 导航视频对比</title>
-<link rel="stylesheet" href="style.css">
-<script defer src="media.js"></script><script defer src="player.js"></script>
+<link rel="stylesheet" href="style.css?v=canvas1">
+<script defer src="media.js"></script><script defer src="player.js?v=canvas1"></script>
 </head>
 <body>
 <header><div class="wrap top">
@@ -20,7 +20,8 @@
 <div class="row methods"><b>对比方法</b><div id="choices" role="group" aria-label="多选对比方法"></div>
 <div class="links"><button id="all">全选</button><button id="one">仅看 RL150</button></div></div>
 </div>
-<div class="caption"><h2 id="title"></h2><span id="status" role="status"></span></div>
+<div class="caption"><h2 id="title"></h2><div class="info"><span id="status" role="status"></span><label>画质 <select id="quality" aria-label="多画面画质"><option value="960">高清 · 540p</option><option value="640">流畅 · 360p</option><option value="1920" disabled>原画 · 1080p</option></select></label><button id="fit" aria-pressed="false">一屏对比</button></div></div>
+<video id="source" muted playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
 <div id="grid"></div>
 <div class="bar">
 <button id="play">同步播放</button>
@@ -31,7 +32,7 @@
 <section id="guide">
 <h2>读图说明</h2>
 <div class="key"><span><i class="line"></i>小车已行驶路径</span><span><i class="risk"></i>行人风险区域</span><span><i class="box"></i>静态障碍物</span><span><i class="goal"></i>导航终点</span></div>
-<p>可多选方法并同步播放，拖动进度条可对齐仿真时间。先到达的小车停留在最后一帧。切换场景会保留已选方法。</p>
+<p>多选时，所有画面由同一帧裁剪。双击可放大或还原单个画面，拖动进度条可查看同一仿真时刻。先到达的小车停留在最后一帧。切换场景会保留已选方法。单选和下载使用 1080p 原视频。</p>
 <p>每位行人在各自的随机起点与终点间往返。画面显示全部行人，6、12、18 人场景分别为距车最近的 4、6、8 人绘制风险区域。视频基于实际仿真记录绘制，选取的案例仅用于展示。</p>
 </section></main>
 </body></html>
